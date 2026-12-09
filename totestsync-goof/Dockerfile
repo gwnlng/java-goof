@@ -1,4 +1,4 @@
-FROM python:3.7.7
+FROM python:3.15.3
 WORKDIR /TestCode
 
 COPY . TestCode/
